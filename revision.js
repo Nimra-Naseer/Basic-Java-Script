@@ -17,36 +17,48 @@
 //     alert(`odd`)
 
 //♥️find largest number
-//-- reduce()
+//👉reduce()
 // let nums = [12,24,53,67,83,91]
 // let largest = nums.reduce((champion,player)=>{
 // return player > champion ? player : champion
 // });
 // console.log(largest)
-//--Math.max
+//👉Math.max
 // let largest = Math.max(12,32,45,67,42)
 // console.log(largest)
-//--Math.max(array)
+//👉Math.max(array)
 // let num=[13,35,57,43,21];
 // let largest =Math.max(...num);
 // console.log(largest);
 
 //♥️print from 1 to n 
-//--for loop
+//👉for loop
 // let n=Number(prompt("Enter the Number:"))
 // for (i = 1 ; i <=n ; i++){
 //     console.log(i)
 // }
-// --while loop without input (btw input possible)
+// 👉while loop without input (btw input possible)
 // let i = 1
 // while(i<=10){
 //     console.log(i)
 //     i++
 // }
-//--do...while without input (btw input possible)
+//👉do...while without input (btw input possible)
 // let i= 1
 // do {
 //     console.log(i)
 //     i++
 // } while(i<=10)
+//♥️Factorial nikalo
+// let factorial=1
+// for(i=1;i<=5;i++){
+//     factorial *=i;
+// }
+// console.log(factorial)
+//♥️Number reverse karo.
+// let reversed = Number(
+//   num.toString().split('').reverse().join('')
+// );
+
+// console.log(reversed);
 //♥️
